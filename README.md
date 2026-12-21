@@ -1,55 +1,58 @@
 # Medusa Brute Force Lab
 
-## Sobre o projeto
+## About the Project
 
-Este projeto tem como objetivo estudar a segurança de mecanismos de autenticação em serviços de rede e aplicações web, utilizando Kali Linux, Medusa, Metasploitable 2 e DVWA.
+This project aims to study the security of authentication mechanisms in network services and web applications using Kali Linux, Medusa, Metasploitable 2, and DVWA.
 
-O laboratório foi desenvolvido em ambiente virtual isolado, permitindo compreender os riscos associados a senhas fracas, tentativas repetidas de autenticação e configurações inadequadas de permissões.
+The laboratory was developed in an isolated virtual environment to understand the risks associated with weak passwords, repeated authentication attempts, and inadequate permission configurations.
 
-## Objetivos
+## Objectives
 
-- Compreender o funcionamento de ataques de força bruta.
-- Estudar autenticação em serviços FTP, SMB e aplicações web.
-- Conhecer a ferramenta Medusa.
-- Identificar configurações inseguras.
-- Analisar mecanismos de proteção.
-- Documentar resultados e medidas de mitigação.
+- Understand how brute-force attacks work.
+- Study authentication mechanisms in FTP, SMB, and web applications.
+- Learn about the Medusa tool.
+- Identify insecure configurations.
+- Analyze security mechanisms and protective measures.
+- Document findings and mitigation strategies.
 
-## Ambiente utilizado
+## Laboratory Environment
 
-| Componente | Descrição |
+| Component | Description |
 |---|---|
-| Kali Linux | Sistema de auditoria |
-| Metasploitable 2 | Máquina vulnerável |
-| DVWA | Aplicação web vulnerável |
-| VirtualBox | Virtualização |
-| Medusa | Ferramenta de auditoria de autenticação |
-| Nmap | Reconhecimento de serviços |
+| Kali Linux | Security testing operating system |
+| Metasploitable 2 | Vulnerable target machine |
+| DVWA | Vulnerable web application |
+| VirtualBox | Virtualization platform |
+| Medusa | Authentication auditing tool |
+| Nmap | Network service discovery tool |
 
-## Cenários estudados
+## Scenarios Studied
 
 ### 1. FTP
-Análise de autenticação, riscos de senhas fracas e recomendações de segurança.
+
+Analysis of authentication mechanisms, weak password risks, and security recommendations.
 
 ### 2. DVWA
-Estudo de formulários de autenticação e mecanismos de proteção contra tentativas automatizadas.
+
+Study of authentication forms and security mechanisms designed to prevent automated login attempts.
 
 ### 3. SMB
-Análise de compartilhamentos, enumeração de recursos, permissões e riscos relacionados à autenticação.
 
-## Medidas de mitigação
+Analysis of shared resources, enumeration, permissions, and authentication-related security risks.
 
-- Utilização de senhas fortes e exclusivas.
-- Implementação de políticas de bloqueio ou limitação de tentativas.
-- Monitoramento de eventos de autenticação.
-- Restrição de acessos desnecessários.
-- Utilização de protocolos seguros.
-- Aplicação do princípio do menor privilégio.
+## Security Mitigations
 
-## Conclusão
+- Use strong and unique passwords.
+- Implement account lockout policies or authentication rate limiting.
+- Monitor authentication events.
+- Restrict unnecessary access.
+- Use secure communication protocols.
+- Apply the principle of least privilege.
 
-O laboratório permitiu compreender os riscos relacionados aos mecanismos de autenticação e a importância de implementar medidas preventivas em serviços de rede e aplicações web.
+## Conclusion
 
-## Aviso
+The laboratory provided an opportunity to understand authentication-related security risks and the importance of implementing preventive measures in network services and web applications.
 
-Todos os estudos foram realizados em ambiente virtual controlado, destinado exclusivamente à aprendizagem e à análise de segurança.
+## Disclaimer
+
+All activities were conducted in an isolated virtual environment exclusively for educational purposes and security analysis.
